@@ -1,0 +1,10 @@
+# Backup / previous revisions — kept locally, versioned by git history instead
+*.backup.html
+
+# Editor
+.vscode/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
